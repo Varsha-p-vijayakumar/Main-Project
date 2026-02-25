@@ -1,0 +1,23 @@
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Backend
+venv/
+__pycache__/
+*.pyc
+student_mentorship
+db_users.txt
+media/
+
+# General
+.env
+.vscode/
+.idea/
+.DS_Store
+*.log
+logs/
+reproduce_issue.py
+verification_results.txt
